@@ -4,7 +4,7 @@
 
 Open the matching movie in Seerr directly from any Letterboxd film page.
 
-<img src="./docs/screenshot.png" alt="Letterboxd to Seerr screenshot" height="750" />
+<img src="./docs/screenshot.png" alt="Letterboxd to Seerr screenshot" width="700" />
 
 </div>
 
